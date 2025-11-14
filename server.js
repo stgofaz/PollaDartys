@@ -19,7 +19,7 @@ const CANDIDATES = [
   "Eduardo Artés",
   "Evelyn Mathei",
   "Harold Mayne-Nicholls",
-  "Blanco/Nulo",
+  "Blanco/Nulo"
 ];
 
 const EXCEL_PATH = path.join(__dirname, "polla_rommel_resultados.xlsx");
